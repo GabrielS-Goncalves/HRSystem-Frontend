@@ -13,12 +13,15 @@ function Login() {
   async function handleSubmit(event) {
     event.preventDefault();
     try {
-      await api.post("/app/login", {
+      const login = await api.post("/app/login", {
         email: emailRef.current?.value,
         password: passwordRef.current?.value,
       });
-      console.log("Login OK!");
-      navigate("/app/dashboard");
+
+      if (login.status === 200) {
+        console.log("Login OK!");
+        navigate("/app/dashboard");
+      };
     } catch (error) {
       if (axios.isAxiosError(error)) {
         console.log("Login Error:", error.response?.data);
