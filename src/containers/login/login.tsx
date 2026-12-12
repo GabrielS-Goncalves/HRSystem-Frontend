@@ -1,4 +1,4 @@
-import { UserCircle, LockCircle } from "reicon-react";
+import { PasswordCheck, UserOctagon } from "reicon-react";
 import { useNavigate } from "react-router-dom";
 import { useRef, type SyntheticEvent } from "react";
 import { api } from "../../services/api.ts";
@@ -39,11 +39,11 @@ function Login() {
             <h1>HRSystem</h1>
             <div className="input-Fields">
               <input type="email" required autoFocus placeholder="Type your email..." ref={ emailRef }/>
-              <UserCircle className="icon" size={32} />
+              <UserOctagon className="icon" size={32} />
             </div>
             <div className="input-Fields">
               <input type="password" required placeholder="Type your password..." ref={ passwordRef } />
-              <LockCircle className="icon" size={32} />
+              <PasswordCheck className="icon" size={32} />
             </div>
             <div>
               <button>Login</button>
