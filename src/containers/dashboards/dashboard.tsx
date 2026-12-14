@@ -2,7 +2,7 @@
 function Dashboard() {
   return (
     <>
-      <title>HRsystem | Dashboard</title>
+      <title>HRSystem | Dashboard</title>
       <div>Dashboard</div>
     </>
   )
