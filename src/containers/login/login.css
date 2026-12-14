@@ -45,6 +45,7 @@
 
   & button:hover {
     background-color: #8f6717;
+    box-shadow: 0 0 10px #8f6717;
     color: white;
   }
 }
@@ -59,16 +60,18 @@
     width: 97%;
     height: 75%;
     border-radius: 6px;
-    border: 2px solid #11232b;
+    border: 2px solid white;
     background: transparent;
     outline: none;
     color: white;
+    box-shadow: 0 0 10px #0000001a;
     font-size: 16px;
     padding: 5px 5px;
     text-align: center;
   }
 
   & input:hover {
+    box-shadow: 0 0 10px #8f6717;
     border: 2px solid #8f6717;
   }
 
