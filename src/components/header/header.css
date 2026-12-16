@@ -77,10 +77,12 @@
 .nav-User {
   display: flex;
   width: 150px;
+  height: 50px;
+  justify-content: space-between;
   border: 1px solid red;
   
   & button {
-    justify-content: space-between;
-
+    height: 100%;
+    margin-left: 10px;
   }
 }
