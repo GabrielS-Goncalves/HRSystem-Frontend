@@ -1,10 +1,10 @@
-import { Menu4, SearchNormal2 } from "reicon-react"
+import { Help, Menu4, SearchNormal2, UserOctagon } from "reicon-react"
 import "./header.css"
 
 function Header() {
   return (
     <header className='central-Header'>
-      <nav className="navbar">
+      <nav className="central-Navbar">
         <div className='nav-Menu'>
           <button>
             <Menu4 color="#ffffff" size={30}/>
@@ -15,14 +15,25 @@ function Header() {
             <img src="../../../src/assets/HRSystem-Logo-Small.png" alt="HRSystem Logo" />
           </figure>
         </div>
-        <div className='nav-Search'>
-          <input type="search" name="" id="" />
-          <button>
-            <SearchNormal2 color="#ffffff" />
-          </button>
+        <div className="nav-Search">
+          <search className='search-Area'>
+            <SearchNormal2 color="#6b7280" size={18} className="search-Icon" />
+            <input type="search" placeholder="Search..." aria-label="Search" />
+            <kbd>
+              <span>Ctrl+</span>
+              <span>K</span>
+            </kbd>
+          </search>
         </div>
         <div className='nav-User'>
-          teste
+          <div>
+            <button>
+              <Help color="white" size={36} />
+            </button>
+            <button>
+              <UserOctagon color="white" size={36} />
+            </button>
+          </div>
         </div>
       </nav>
     </header>
